@@ -1,6 +1,6 @@
 # Nexterm — Terms of Use / Termos de Uso
 
-Copyright (c) 2026 kennedyfaro. All rights reserved. / Todos os direitos reservados.
+Copyright (c) 2026 NetworkSupport. All rights reserved. / Todos os direitos reservados.
 
 ## English
 
